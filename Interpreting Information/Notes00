@@ -1,0 +1,88 @@
+##Interpreting Information
+What is Computer Science?
+Computer science is the study of how information is represented, processed, and used to solve problems. It is not only about programming—it is about thinking logically and finding efficient solutions. Programming is simply one way to tell a computer how to solve a problem.
+
+##Problem Solving
+Every problem has three parts:
+Input → Algorithm → Output
+Input: the information you start with.
+Algorithm: the step-by-step process that solves the problem.
+Output: the final result.
+
+The algorithm is the "brain" that transforms the input into the output.
+
+##Abstraction
+Abstraction means simplifying a complex problem by focusing only on what is important.
+Instead of trying to solve a huge problem all at once, we break it into smaller and easier parts. This makes problems easier to understand and solve.
+
+##Binary
+Computers only understand two values:
+0 = Off
+1 = On
+These values are called bits (binary digits).
+Everything inside a computer—numbers, text, images, videos, and music—is stored as combinations of 0s and 1s.
+
+##Bits and Bytes
+1 bit = 0 or 1
+8 bits = 1 byte
+A single byte can represent 256 different values (0–255).
+
+Computers use standards to convert numbers into letters.
+ASCII represents letters using numbers (for example, A = 65).
+Unicode is a newer standard that supports many languages and emojis.
+
+##How Computers Store Images
+Images are made of tiny dots called pixels.
+Each pixel stores three colors:
+Red
+Green
+Blue (RGB)
+By combining different amounts of these three colors, computers can display millions of colors.
+
+##Videos and Music
+A video is simply many images (frames) shown very quickly.
+Music is stored as digital information representing notes, volume, and duration.
+
+##Algorithms
+An algorithm is a list of instructions for solving a problem.
+A good algorithm solves the problem correctly and efficiently.
+
+##Searching Algorithms
+Linear Search
+Checks one item at a time.
+Example:
+A → B → C → D → E
+Simple, but slow.
+
+Binary Search
+Works only when the data is sorted.
+Instead of checking every item, it always checks the middle and eliminates half of the remaining possibilities.
+Example:
+1000 items
+↓
+500
+↓
+250
+↓
+125
+↓
+...
+This is much faster than Linear Search.
+
+##Pseudocode
+Pseudocode is a simple way to write an algorithm using plain language before writing real code.
+Example:
+Start
+Ask for a name
+If the name exists
+    Show the result
+Else
+    Show "Not found"
+End
+It helps developers plan the solution before programming.
+
+Important Programming Concepts
+Functions: actions the computer performs.
+Conditionals (if/else): allow the program to make decisions.
+Boolean expressions: can only be True or False.
+Loops: repeat instructions until a condition is met.
