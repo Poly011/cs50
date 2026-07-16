@@ -1,1 +1,1 @@
-print("Hello World, thanks for the fist class cs50!")
+print("Hello World, thanks for my fist cs50 class!")

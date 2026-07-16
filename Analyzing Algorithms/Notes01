@@ -1,0 +1,90 @@
+# Algorithms
+What is an Algorithm?
+An algorithm is a step-by-step process used to solve a specific problem.
+Every algorithm has:
+- Input
+- Output
+- Clear and ordered steps
+- A finite sequence of instructions
+A good algorithm solves a problem correctly and efficiently.
+
+## Algorithm Analysis
+Algorithms are analyzed by:
+- Time Complexity: How many steps the algorithm takes.
+- Space Complexity: How much memory it uses.
+Instead of measuring seconds, computer scientists measure how the number of steps grows as the input size (**n**) increases.
+
+## Big O Notation
+Big O (O) describes the **worst-case** performance of an algorithm.
+Common complexities:
+- O(1) → Constant
+- O(log n) → Logarithmic
+- O(n) → Linear
+- O(n log n) → Log Linear
+- O(n²) → Quadratic
+- O(2ⁿ) → Exponential
+- O(n!) → Factorial
+The smaller the complexity, the more efficient the algorithm is for large datasets.
+
+## Omega Notation
+Omega (Ω) describes the best-case performance of an algorithm.
+- Big O = Worst Case
+- Omega = Best Case
+
+## Searching Algorithms
+Linear Search
+Checks each element one by one until the target is found.
+Example:
+A → B → C → D → E
+- Works with any list.
+- Simple but slower for large datasets.
+- **Worst Case:** O(n)
+- **Best Case:** Ω(1)
+
+Binary Search
+Works only on sorted lists.
+Instead of checking every element, it repeatedly checks the middle and eliminates half of the remaining data.
+Example:
+1000
+ ↓
+500
+ ↓
+250
+ ↓
+125
+ ↓
+...
+- Much faster than Linear Search.
+- **Worst Case:** O(log n)
+- **Best Case:** Ω(1)
+
+## Sorting Algorithms
+Selection Sort
+Finds the smallest element and places it in the correct position.
+- **Worst Case:** O(n²)
+- **Best Case:** Ω(n²)
+
+Bubble Sort
+Compares adjacent elements and swaps them if they are in the wrong order.
+- **Worst Case:** O(n²)
+- **Best Case:** Ω(n)
+
+Insertion Sort
+Builds a sorted list by inserting each element into its correct position.
+- **Worst Case:** O(n²)
+- **Best Case:** Ω(n)
+
+Merge Sort
+Uses the **Divide → Sort → Merge** strategy.
+- Splits the list into smaller parts.
+- Sorts each part recursively.
+- Merges everything back together.
+- **Worst Case:** O(n log n)
+- **Best Case:** Ω(n log n)
+
+## Recursion
+Recursion is a technique where a function calls itself to solve a smaller version of the same problem.
+
+A recursive algorithm always has:
+- A **base case** (when it stops).
+- A **recursive case** (where it calls itself).
