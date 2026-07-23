@@ -1,0 +1,88 @@
+# Artificial Intelligence Notes
+This repository contains my study notes on the fundamental concepts of Artificial Intelligence (AI). The material covers the core algorithms, learning techniques, and language processing methods that form the foundation of modern AI systems.
+
+## Topics Covered
+
+### Artificial Intelligence
+- Definition of AI
+- Real-world applications
+- Advantages and limitations
+
+### Decision Trees
+- Rule-based decision making
+- Logical question sequences
+- Simple AI problem-solving
+
+### Minimax Algorithm
+- Optimal decision-making for two-player games
+- Max and Min players
+- Game state evaluation
+
+### Depth-Limited Search
+- Efficient search in complex games
+- Limiting search depth to reduce computation
+- Trade-off between speed and accuracy
+
+### Evaluation Functions
+- Estimating the quality of a game state
+- Used when the final outcome cannot be computed
+- Essential for game-playing AI
+
+### Machine Learning
+- Learning from data instead of explicit programming
+- Improving performance through experience
+
+### Reinforcement Learning
+- Learning through trial and error
+- Rewards and penalties
+- Exploration vs. exploitation
+
+### Neural Networks
+- Brain-inspired computing models
+- Neurons, weights, and biases
+- Training using datasets
+
+### Natural Language Processing (NLP)
+- Understanding and generating human language
+- Text classification
+- Language modeling
+
+### Word Embeddings
+- Converting words into numerical vectors
+- Capturing semantic relationships between words
+
+### Attention Mechanism
+- Focusing on the most relevant information
+- Improving language understanding
+
+### Transformers
+- Modern neural network architecture
+- Foundation of Large Language Models (LLMs)
+- Used in models such as GPT and BERT
+
+## Learning Outcomes
+
+After completing these notes, I gained an understanding of:
+
+- AI fundamentals and real-world applications.
+- Decision-making algorithms used in games.
+- Search techniques for complex problems.
+- Machine Learning and Reinforcement Learning concepts.
+- Neural Networks and their training process.
+- Natural Language Processing techniques.
+- Word embeddings and semantic representations.
+- Attention mechanisms and Transformer architectures.
+- The core principles behind modern Large Language Models.
+
+## Technologies & Concepts
+- Artificial Intelligence
+- Machine Learning
+- Reinforcement Learning
+- Neural Networks
+- Natural Language Processing (NLP)
+- Decision Trees
+- Minimax Algorithm
+- Search Algorithms
+- Word Embeddings
+- Transformers
+- Large Language Models (LLMs)

@@ -1,0 +1,218 @@
+# Data Structures
+What are Data Structures?
+A **data structure** is a way of organizing and storing data in a computer's memory.
+Choosing the right data structure is important because it affects how fast data can be **stored, searched, inserted, and removed**.
+Different data structures are designed for different situations. Some prioritize speed, while others prioritize flexibility or memory efficiency.
+
+## Memory
+Memory (RAM) is where a computer stores data while a program is running.
+Memory is organized into **bytes**, and every byte has its own unique **address**, similar to a house having its own street address.
+Data structures use these memory addresses to organize and access information efficiently.
+
+## Arrays
+An **array** is the simplest data structure.
+It stores elements **next to each other** in memory (contiguous memory), making it very fast to access any element using its index.
+Example:
+
+```
+Index:  0   1   2   3
+
+Value: [5] [8] [2] [9]
+```
+Advantages
+- Very fast access to elements.
+- Simple to use.
+- Supports random access.
+Disadvantages
+- Fixed size.
+- If the array becomes full, a larger array must be created and all elements copied to the new location.
+Arrays are a good choice when the amount of data does not change often.
+
+## Linked Lists
+A **Linked List** stores elements in separate locations in memory.
+Instead of placing elements next to each other, each element (called a **node**) stores:
+- The data.
+- A pointer to the next node.
+Example:
+```
+[10 | • ] → [20 | • ] → [30 | NULL]
+```
+Unlike arrays, linked lists can easily grow or shrink because new nodes can be placed anywhere in memory.
+
+Advantages
+- Dynamic size.
+- Fast insertion and deletion.
+- No need for contiguous memory.
+ Disadvantages
+- Slower searching.
+- Cannot use Binary Search.
+- Uses more memory because each node stores a pointer.
+
+## Pointers
+A **pointer** is a variable that stores the memory address of another value.
+Instead of storing the actual data, it stores **where the data is located**.
+Pointers are what connect nodes together in linked lists, trees, and many other data structures.
+Think of a pointer as an arrow pointing to the next piece of information.
+
+## Binary Search Trees (BST)
+A **Binary Search Tree** organizes data like a tree.
+Each node has at most two children.
+Rules:
+- Left child → Smaller than the parent.
+- Right child → Greater than the parent.
+Example:
+
+```
+        8
+      /   \
+     4     10
+    / \      \
+   2   6      15
+```
+
+Because of this organization, searching becomes much faster.
+Instead of checking every element, half of the tree can be ignored at every step.
+Average search time:
+**O(log n)**
+
+## Balanced Trees
+A Binary Search Tree is only efficient if it stays balanced.
+Good example:
+
+```
+      4
+     / \
+    2   6
+   / \ / \
+  1  3 5  7
+```
+Bad example:
+
+```
+1
+ \
+  2
+   \
+    3
+     \
+      4
+```
+
+A balanced tree keeps searching fast, while an unbalanced tree behaves almost like a linked list.
+
+## Hash Tables
+A **Hash Table** is one of the fastest data structures for searching.
+Instead of searching every element, it uses a **hash function** to calculate exactly where data should be stored.
+Example:
+```
+"Maria"
+
+↓
+
+Hash Function
+
+↓
+
+Index 12
+```
+
+Searching is usually very close to:
+**O(1)** (constant time)
+
+## Collisions
+Sometimes two different values produce the same index.
+This is called a **collision**.
+Example:
+
+```
+Index 11
+
+↓
+
+Luigi
+↓
+
+Link
+↓
+
+Lucas
+```
+A common solution is **chaining**, where multiple values are stored together using a linked list.
+
+## Tries
+A **Trie** is a tree specially designed to store words.
+Each level represents one letter.
+Example:
+
+```
+T
+│
+O
+│
+A
+│
+D
+```
+Tries are commonly used for:
+- Dictionaries
+- Spell checkers
+- Search suggestions
+- Autocomplete
+ Advantages
+- Extremely fast searching.
+- Efficient for finding words with the same prefix.
+ Disadvantages
+- Uses a large amount of memory.
+
+## Abstract Data Types (ADT)
+An **Abstract Data Type (ADT)** describes **what a data structure does**, but not **how it is implemented**.
+Different data structures can implement the same ADT.
+Common ADTs:
+- Dictionary
+- Queue
+- Stack
+
+## Dictionary
+A **Dictionary** stores information as **key-value pairs**.
+Example:
+```
+Name → Phone Number
+
+John → 555-1234
+Emma → 555-9876
+```
+Dictionaries can be implemented using arrays, linked lists, trees, or hash tables.
+
+## Queue (FIFO)
+A **Queue** works like a line at a supermarket.
+The first person to enter is the first person to leave.
+This principle is called:
+**FIFO (First In, First Out)**
+Operations:
+- Enqueue → Add an element.
+- Dequeue → Remove the first element.
+Example:
+```
+Front
+
+A → B → C
+
+Back
+```
+
+## Stack (LIFO)
+A **Stack** works like a stack of plates.
+The last plate placed on top is the first one removed.
+This principle is called:
+**LIFO (Last In, First Out)**
+Operations:
+- Push → Add an element.
+- Pop → Remove the last element.
+Example:
+```
+Top
+
+C
+B
+A
+```

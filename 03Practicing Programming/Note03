@@ -1,0 +1,149 @@
+#Python Basics
+What is Programming?
+Programming is the process of writing instructions that tell a computer how to solve a problem.
+Programmers write source code, which is easy for humans to read. Computers, however, only understand machine code (0s and 1s). Therefore, source code must be translated before it can be executed.
+There are two ways to do this:
+- Compiler: Translates the entire program before it runs.
+- Interpreter: Translates and executes the program line by line.
+Python is an interpreted language, making it easy to write and run programs quickly.
+---
+
+#Variables
+A variable stores information that can be used later in the program.
+Example:
+```python
+name = "Alice"
+age = 20
+```
+Variables can store different types of data, such as text, numbers, or decimal values.
+
+#Functions
+A function is a reusable block of code that performs a specific task.
+Common built-in functions:
+- `print()` → Displays output.
+- `input()` → Receives user input.
+- `int()` → Converts text to an integer.
+- `float()` → Converts text to a decimal number.
+- `round()` → Rounds numbers.
+You can also create your own functions.
+```python
+def hello():
+    print("Hello!")
+```
+Functions help keep code organized and avoid repetition.
+
+#User Input
+The `input()` function asks the user for information.
+```python
+name = input("What's your name? ")
+```
+Since `input()` always returns a string, numbers must be converted before performing calculations.
+```python
+age = int(input("Age: "))
+```
+#Data Types
+Python uses different data types to represent different kinds of values.
+- `str` → Text
+- `int` → Whole numbers
+- `float` → Decimal numbers
+Examples:
+```python
+name = "John"
+age = 18
+height = 1.75
+```
+
+#Strings
+Strings represent text.
+Useful string methods:
+- `.strip()` → Removes extra spaces.
+- `.title()` → Capitalizes each word.
+- `.lower()` → Converts text to lowercase.
+- `.split()` → Splits a string into multiple parts.
+Example:
+```python
+name = input().strip().title()
+```
+These methods make user input cleaner and more consistent.
+
+#F-Strings
+F-strings allow variables to be inserted directly into text.
+```python
+name = "Alice"
+print(f"Hello, {name}")
+```
+They are easier to read than string concatenation.
+
+#Conditionals
+Conditionals allow a program to make decisions.
+Python uses:
+- `if`
+- `elif`
+- `else`
+Example:
+```python
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")
+```
+The program executes different code depending on whether a condition is True or False.
+#Loops
+Loops repeat instructions.
+While Loop
+```python
+i = 0
+while i < 3:
+    print("Hello")
+    i += 1
+```
+For Loop
+```python
+for i in range(3):
+    print("Hello")
+```
+`range()` generates a sequence of numbers and is commonly used with `for`.
+
+#Lists
+A list stores multiple values in a single variable.
+```python
+colors = ["Red", "Blue", "Green"]
+```
+Access elements using their index.
+```python
+print(colors[0])
+```
+You can also iterate through a list.
+```python
+for color in colors:
+    print(color)
+```
+Lists are useful for storing collections of related data.
+
+#Dictionaries
+A dictionary stores information as key-value pairs.
+```python
+student = {
+    "Name": "Alice",
+    "Age": 20
+}
+```
+Access values using their keys.
+```python
+print(student["Name"])
+```
+Dictionaries are ideal when data has meaningful labels instead of numeric indexes.
+
+#Libraries
+A library is a collection of code created by other developers.
+Instead of writing everything yourself, you can import libraries to add new features.
+Examples:
+- `random` → Generates random values.
+- `statistics` → Performs mathematical calculations.
+- `sys` → Accesses command-line arguments.
+- `requests` → Communicates with web APIs.
+
+#APIs
+An API (Application Programming Interface) allows programs to communicate with external services.
+A Python program can send a request to a website, receive data, and use that data inside the program.
+APIs are commonly used in applications such as weather apps, online stores, banking systems, artificial intelligence, and social media.

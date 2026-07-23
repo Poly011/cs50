@@ -1,0 +1,95 @@
+##The World Wide Web
+The World Wide Web is a service that runs on the Internet.
+Browsers communicate with web servers using the HTTP protocol to request and receive web pages.
+
+##HTML
+HTML (HyperText Markup Language) is used to structure the content of web pages.
+It uses tags and attributes to define elements such as:
+- Headings
+- Paragraphs
+- Lists
+- Tables
+- Images
+- Videos
+- Links
+- Forms
+
+##Document Object Model (DOM)
+The DOM (Document Object Model) is a tree structure created by the browser from an HTML document.
+Each HTML element becomes a node in the tree, allowing JavaScript to access and modify the page dynamically.
+
+##URLs
+A URL identifies the location of a resource on the web.
+It contains:
+- Protocol (HTTP or HTTPS)
+- Domain name
+- File or resource path
+
+##Forms
+Forms collect information from users.
+Common form elements include:
+- Text inputs
+- Search fields
+- Buttons
+- Email inputs
+
+Forms send data to a server using methods such as GET.
+
+##Input Validation
+HTML can validate user input before sending it to the server.
+Validation can be done using:
+- Input types (email, search, etc.)
+- Regular expressions (Regex)
+- Pattern attributes
+
+##CSS
+CSS (Cascading Style Sheets) controls the appearance of web pages.
+It is used to style:
+- Colors
+- Fonts
+- Spacing
+- Layout
+- Alignment
+
+CSS can be written:
+- Inline
+- Internal
+- External
+
+##CSS Selectors
+Selectors define which HTML elements receive a style.
+Common selectors include:
+- Element selectors
+- ID selectors (#)
+- Class selectors (.)
+
+Pseudo-selectors, such as :hover, apply styles based on user interaction.
+
+##Bootstrap
+Bootstrap is a CSS framework that provides pre-built components and responsive layouts.
+It allows developers to create modern websites more quickly.
+
+##JavaScript
+JavaScript adds interactivity to web pages.
+It can:
+- Respond to user actions
+- Modify HTML elements
+- Change CSS styles
+- Validate forms
+- Update content dynamically
+
+##Events
+JavaScript reacts to events such as:
+- Click
+- Submit
+- Keyup
+- DOMContentLoaded
+
+Event listeners execute functions when these events occur.
+
+##DOM Manipulation
+JavaScript can access and modify the DOM by:
+- Changing text
+- Updating styles
+- Creating or removing elements
+- Responding to user input

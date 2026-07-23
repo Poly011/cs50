@@ -1,0 +1,161 @@
+#Internet
+What is the Internet?
+The Internet is a global network of computers that communicate with each other. Unlike older communication systems, computers can exchange information automatically without human intervention.
+For this communication to work, every computer must follow the same set of rules, called **protocols**.
+
+#Protocols
+A protocol is a set of rules that defines how computers communicate.
+Just like people follow rules when having a conversation, computers use protocols to ensure that information is sent and received correctly.
+Some of the most important Internet protocols are:
+- IP
+- TCP
+- DNS
+- DHCP
+- UDP
+- HTTP
+
+#Internet Protocol (IP)
+Every device connected to the Internet needs a unique address called an **IP address**.
+An IP address identifies where data should be sent.
+When a message is too large, IP divides it into smaller pieces called **packets**. These packets travel independently through the Internet and are reassembled when they reach their destination.
+
+#Transmission Control Protocol (TCP)
+IP only delivers packets.
+TCP makes communication reliable by:
+- Numbering packets.
+- Reordering packets if they arrive out of order.
+- Detecting missing packets.
+- Requesting lost packets to be sent again.
+- Checking for transmission errors.
+
+TCP also uses **port numbers**, allowing multiple applications (such as browsers and email clients) to communicate at the same time.
+TCP is ideal when every piece of data must arrive correctly.
+
+
+User Datagram Protocol (UDP)
+
+UDP is a faster alternative to TCP.
+
+Unlike TCP, UDP does not:
+
+- Check packet order.
+- Request missing packets.
+- Guarantee delivery.
+
+This makes UDP ideal for:
+
+- Video streaming
+- Online gaming
+- Voice calls
+- Live broadcasts
+
+In these situations, speed is more important than perfect accuracy.
+
+#Routing
+Packets do not travel directly from one computer to another.
+Instead, they pass through multiple **routers**.
+A router examines the destination IP address and decides the best path for the packet.
+If one route becomes unavailable, routers automatically choose another path.
+This makes the Internet reliable even when parts of the network fail.
+
+#DNS (Domain Name System)
+Humans remember names more easily than numbers.
+DNS converts domain names into IP addresses.
+Example:
+google.com
+
+↓
+
+DNS
+
+↓
+
+142.250.xxx.xxx
+```
+
+DNS is often called the Internet's "phone book."
+
+#DHCP (Dynamic Host Configuration Protocol)
+Every device on a network needs an IP address.
+Instead of assigning addresses manually, DHCP automatically provides an available IP address whenever a device connects to the network.
+This prevents duplicate addresses and simplifies network management.
+
+#IPv4 and IPv6
+IPv4 uses **32-bit addresses**, allowing about **4.3 billion unique addresses**.
+As the number of Internet-connected devices increased, IPv4 addresses became exhausted.
+IPv6 was introduced to solve this problem.
+IPv6 uses **128-bit addresses**, providing an enormous number of unique addresses for future devices.
+
+#NAT (Network Address Translation)
+NAT allows multiple devices to share a single public IP address.
+Inside a home or company, devices receive **private IP addresses**.
+When they access the Internet, the router translates the private address into its public address.
+This reduces the number of public IP addresses required.
+
+#HTTP (Hypertext Transfer Protocol)
+HTTP defines how web browsers communicate with web servers.
+When a user visits a website:
+1. The browser sends an HTTP request.
+2. The server processes the request.
+3. The server sends an HTTP response.
+4. The browser displays the webpage.
+Common HTTP methods include:
+- GET → Retrieve information.
+- POST → Send information.
+
+#HTTP Status Codes
+Servers respond with status codes that indicate the result of a request.
+Common examples:
+
+- 200 → OK
+- 301 → Moved Permanently
+- 403 → Forbidden
+- 404 → Not Found
+- 500 → Internal Server Error
+- 503 → Service Unavailable
+These codes help browsers understand whether a request was successful.
+
+#URL Structure
+A URL contains several components.
+Example:
+https://www.example.com/folder/page.html
+
+#Parts of a URL:
+- Scheme → https
+- Subdomain → www
+- Domain → example
+- Top-Level Domain → .com
+- Path → /folder/page.html
+Each part helps locate a specific resource on the Internet.
+
+#Scaling
+As more users access a service, more computing resources are required.
+There are two main ways to scale:
+Vertical Scaling
+- Increase the power of one computer.
+- Example: More CPU, RAM, or storage.
+
+Horizontal Scaling
+- Add more computers.
+- Distribute requests among multiple machines.
+
+Horizontal scaling is generally more flexible for large systems.
+
+#Cloud Computing
+Cloud computing allows businesses to rent computing resources instead of owning physical servers.
+Resources can be increased or decreased whenever necessary, reducing costs and improving flexibility.
+Large cloud providers make it possible to run applications without maintaining physical hardware.
+
+#Virtualization and Containers
+Virtualization creates complete virtual computers, each with its own operating system.
+Containers only isolate the application, sharing the host operating system.
+Containers are lighter, start faster, and use fewer resources than virtual machines.
+
+#High Availability
+Modern systems are designed to avoid single points of failure.
+If one server fails, another immediately takes over.
+This is achieved through:
+- Redundancy
+- Load Balancing
+- Cloud Infrastructure
+These techniques keep websites and applications available even during hardware failures.

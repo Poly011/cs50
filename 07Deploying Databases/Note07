@@ -1,0 +1,93 @@
+##Databases
+A database is an organized collection of data used to store, manage, and retrieve information efficiently.
+Different types include:
+
+* Flat-file databases
+* Relational databases
+* NoSQL databases
+
+##Flat-File Databases
+A flat-file database stores data in a single file, usually in CSV format.
+Data is organized into rows and columns.
+It is simple but becomes inefficient when searching or updating large amounts of data.
+
+##Relational Databases
+Relational databases organize data into multiple related tables.
+Each table stores specific information and connects to other tables using unique identifiers.
+This reduces duplicate data and improves organization.
+
+##SQL
+SQL (Structured Query Language) is used to interact with relational databases.
+It allows users to:
+
+* Create data
+* Read data
+* Update data
+* Delete data
+
+These operations are known as CRUD.
+
+##SQLite
+SQLite is a lightweight relational database management system.
+It is commonly used in web applications, mobile apps, and small projects.
+It supports standard SQL commands without requiring a database server.
+
+##Main SQL Commands
+SELECT → Retrieves data from a table.
+
+INSERT → Adds new records.
+
+UPDATE → Modifies existing records.
+
+DELETE → Removes records.
+
+WHERE → Filters results.
+
+ORDER BY → Sorts data.
+
+GROUP BY → Groups similar records.
+
+LIMIT → Restricts the number of returned rows.
+
+##Primary and Foreign Keys
+Primary Key
+A unique identifier for each record in a table.
+
+Foreign Key
+A field that connects one table to another by referencing a primary key.
+
+These keys create relationships between tables.
+
+##Database Relationships
+One-to-One
+One record is related to exactly one record in another table.
+
+One-to-Many
+One record can be related to multiple records.
+
+Many-to-Many
+Multiple records from one table can relate to multiple records in another table through a junction table.
+
+##Joins
+A JOIN combines data from multiple tables based on related keys.
+It allows information stored in different tables to be retrieved together.
+
+##Nested Queries
+A nested query (subquery) is a query inside another query.
+The result of the inner query is used by the outer query.
+
+##Indexes
+Indexes improve database performance by making searches much faster.
+They reduce search time but require additional storage.
+
+##NoSQL
+NoSQL databases store data as documents instead of tables.
+They are flexible and work well with large amounts of unstructured data.
+
+##Race Conditions
+Race conditions happen when multiple users try to update the same data simultaneously.
+Transactions help prevent inconsistent results by ensuring operations are completed safely.
+
+##SQL Injection
+SQL Injection is a security attack where malicious SQL code is inserted through user input.
+It can be prevented by using parameterized queries and validating user input.

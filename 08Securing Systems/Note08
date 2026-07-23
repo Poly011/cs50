@@ -1,0 +1,80 @@
+##Authentication and Authorization
+Authentication is the process of verifying a user's identity.
+Authorization determines what resources or actions an authenticated user is allowed to access.
+
+##Passwords
+Passwords are the most common method of authentication.
+Strong passwords should be:
+
+* Long
+* Unique
+* Random
+  Weak passwords are easy to guess and make systems vulnerable.
+
+##Brute Force Attacks
+A brute force attack tries every possible password until the correct one is found.
+Longer and more complex passwords make these attacks much more difficult.
+
+##Rate Limiting
+Rate limiting restricts the number of login attempts within a certain period.
+This slows attackers and helps prevent brute force attacks.
+
+##Password Managers
+Password managers generate and securely store strong, unique passwords.
+Users only need to remember one master password.
+
+##Two-Factor Authentication (2FA)
+Two-factor authentication requires two different forms of verification, such as:
+
+* Something you know (password)
+* Something you have (phone or security key)
+
+This provides an additional layer of security.
+
+##Hashing
+Hashing converts a password into a fixed-length value.
+Hash functions are one-way, meaning the original password cannot be recovered from the hash.
+
+##Rainbow Tables
+Rainbow tables are precomputed lists of password hashes used to crack hashed passwords.
+They make common passwords easier to discover.
+
+##Salting
+Salting adds random data to a password before hashing.
+Even if two users have the same password, their hash values will be different, making attacks much harder.
+
+##Cryptography
+Cryptography protects information by converting readable data into encrypted data.
+Only authorized users can decrypt and read the original information.
+
+##Secret Key Cryptography
+Secret key (symmetric) cryptography uses the same key for both encryption and decryption.
+It is fast but requires both users to securely share the same key.
+
+##Public Key Cryptography
+Public key (asymmetric) cryptography uses two keys:
+
+* Public key for encryption
+* Private key for decryption
+
+It enables secure communication without sharing a secret key in advance.
+
+##Passkeys
+Passkeys replace traditional passwords using public key cryptography.
+They provide secure, passwordless authentication.
+
+##End-to-End Encryption
+End-to-end encryption ensures that only the sender and recipient can read a message.
+Even the service provider cannot access the encrypted content.
+
+##Secure Deletion
+Standard file deletion only removes the file reference.
+Secure deletion permanently overwrites the data, making recovery much more difficult.
+
+##Full Disk Encryption
+Full disk encryption encrypts all data stored on a device.
+Without the correct password or encryption key, the data remains unreadable.
+
+##Ransomware
+Ransomware is malware that encrypts a victim's files and demands payment for the decryption key.
+Regular backups and strong security practices help protect against these attacks.
